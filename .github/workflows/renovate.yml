@@ -42,4 +42,3 @@ jobs:
           LOG_LEVEL: ${{ github.event.inputs.log_level }}
           RENOVATE_REPOSITORIES: ${{ github.repository }}
           RENOVATE_FORCE: ${{ github.event.inputs.ignore_schedule == 'true' && '{"schedule":null}' || '{} '}}
-0
